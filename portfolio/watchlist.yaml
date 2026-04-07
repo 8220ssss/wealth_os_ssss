@@ -1,0 +1,27 @@
+# 说明：
+# - 本文件用于记录观察名单。
+# - 不代表真实标的；下方内容均为 示例 / example。
+# - 后续可直接复制一个条目后修改。
+
+watchlist:
+  - name: "示例公司 / example"
+    status: "示例 / example：初看"
+    reason_for_watch: "示例 / example：可能存在研究价值，但逻辑仍需验证"
+    key_questions:
+      - "示例 / example：商业模式是否清晰"
+      - "示例 / example：增长是否可持续"
+      - "示例 / example：估值是否进入可研究区间"
+    triggers_to_act:
+      - "示例 / example：财报或公告验证核心逻辑"
+      - "示例 / example：关键变量改善"
+      - "示例 / example：价格进入目标区间"
+    notes: "示例 / example：这里写一句补充备注"
+watchlist:
+  - 半导体
+  - HBM
+  - 先进封装
+  - AI服务器链
+  - 黄金
+  - 石油
+  - 资源股
+  - 中国新能源

@@ -1,0 +1,6 @@
+date,action,name,ticker,market,asset_type,quantity,price,currency,fees,tags,notes,data_status
+YYYY-MM-DD,BUY,示例公司A / Example Company A,EXAMPLE1,US,stock,0,0,USD,0,"示例 / example: initial buy","示例 / example：这里写交易原因","示例 / example"
+YYYY-MM-DD,ADD,示例公司A / Example Company A,EXAMPLE1,US,stock,0,0,USD,0,"示例 / example: add position","示例 / example：这里写加仓原因","示例 / example"
+YYYY-MM-DD,SELL,示例公司B / Example Company B,EXAMPLE2,US,stock,0,0,USD,0,"示例 / example: trim or exit","示例 / example：这里写卖出原因","示例 / example"
+date,name,action,price,size,reason
+2026-04-xx,洛阳钼业,sell,18.2,,降低工业金属beta，准备等待更优机会切换主线

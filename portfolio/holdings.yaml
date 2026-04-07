@@ -1,0 +1,114 @@
+# 说明：
+# - 本文件用于记录真实持仓。
+# - 下方内容均为 示例 / example，不代表你的实际持仓。
+# - 后续可直接复制一个条目后修改。
+
+holdings:
+  - name: "示例公司 / example"
+    market: "示例 / example：US"
+    position_status: "示例 / example：持有中"
+    cost: "示例 / example：0"
+    thesis: "示例 / example：核心逻辑写 2 到 3 句话，说明为什么持有。"
+    key_variables:
+      - "示例 / example：收入增速"
+      - "示例 / example：利润率"
+      - "示例 / example：现金流"
+    change_my_mind_signals:
+      - "示例 / example：核心逻辑被事实证伪"
+      - "示例 / example：关键变量持续恶化"
+      - "示例 / example：管理层行为明显削弱股东价值"
+    notes: "示例 / example：这里写一句持仓备注"
+
+# 输出风格指南
+
+positions:
+  - name: 紫金矿业
+    code: ""
+    market: A/H
+    role: resource_core
+    cost: null
+    status: active
+    exposure:
+      - gold
+      - copper
+      - resource_beta
+    thesis: 资源平台型核心仓，体质较厚，缓冲更强
+    notes: 不是防御股，只是资源里相对更能扛
+
+  - name: ST新潮
+    code: ""
+    market: A
+    role: tactical_oil_beta
+    cost: null
+    status: active
+    exposure:
+      - oil_price
+      - energy_supply_risk
+    thesis: 油价主线对冲腿，主线纯但波动大
+    notes: 不是长期稳定器
+
+  - name: ASMPT
+    code: ""
+    market: HK
+    role: non_resource_core
+    cost: null
+    status: active
+    exposure:
+      - ai_capex
+      - advanced_packaging
+      - semiconductor_equipment
+    thesis: 组合中最重要的异质性资产
+    notes: 中期逻辑独立，短线受利率压估值
+
+  - name: 龙资源
+    code: ""
+    market: HK
+    role: catalyst_watch
+    cost: 11
+    status: active
+    exposure:
+      - gold
+      - small_cap_sentiment
+    thesis: 主要看黄金方向和股东回报催化
+    notes: 更像催化等待仓
+
+  - name: 中国铝业
+    code: ""
+    market: A/H
+    role: cyclical_beta
+    cost: null
+    status: active
+    exposure:
+      - aluminum
+      - commodity_beta
+      - energy_cost
+    thesis: 铝链中更偏商品beta
+    notes: 可交易，不一定舒适
+
+  - name: 南山铝业
+    code: ""
+    market: A
+    role: edge_position
+    cost: null
+    status: active
+    exposure:
+      - aluminum_processing
+      - manufacturing_margin
+    thesis: 更吃加工制造链利润
+    notes: 缓冲较薄
+
+  - name: 西部水泥
+    code: ""
+    market: HK
+    role: edge_position
+    cost: 2.8
+    status: active
+    exposure:
+      - construction_cycle
+      - regional_demand
+      - cashflow_repair
+    thesis: 边缘仓，非当前全球主线核心
+
+closed_or_reduced:
+  - name: 洛阳钼业
+    note: 已在18.2元卖出，后续默认不作为当前持仓核心分析对象，但可作为历史复盘案例
